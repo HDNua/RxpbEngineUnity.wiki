@@ -3,7 +3,8 @@ RXPB 프로젝트의 첫 위키 페이지에 오신 것을 환영합니다!
 = 개요 =
 RXPB 프로젝트는 "Rockman X: Pandora's Box(가제)" 팬 게임을 만드는 프로젝트입니다.
 록맨에 대해서는 [https://namu.wiki/w/%EB%A1%9D%EB%A7%A8%20X 다음 문서]를 참조하세요.
-프로젝트 데모 영상은 다음 링크를 참조하세요.
+프로젝트 소개는 다음 링크를 참조하세요.
+* http://hdnua.tistory.com/60 
 * https://youtu.be/Gfz7HziVJ5E
 * https://youtu.be/YfypBYm6bgU
 
@@ -26,7 +27,7 @@ RXPB 프로젝트는 "Rockman X: Pandora's Box(가제)" 팬 게임을 만드는 
 
 = 참조할 만한 튜토리얼이 있나요? =
 == Unity 입문자 ==
-* http://hdnua.tistory.com/29
+* http://www.unity3dkorea.com/event_free/tutorial.php
 
 == RXPB 튜토리얼 ==
-* https://goo.gl/AJRfPw
+* [https://goo.gl/AJRfPw RXPB Engine Usage]
