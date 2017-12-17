@@ -31,3 +31,6 @@ RXPB 프로젝트는 "Rockman X: Pandora's Box(가제)" 팬 게임을 만드는 
 
 == RXPB 튜토리얼 ==
 * [https://goo.gl/AJRfPw RXPB Engine Usage]
+
+== 기타 ==
+이슈 탭에 질문 남겨주시면 답글 단 후에 위키 문서로 정리하여 공유할 예정입니다.
